@@ -1,11 +1,8 @@
 # to do list
 ### last updated: 1:24PM, 12/01/2026
 
-- [ ] ~~explode~~
 - [ ] `world.cpp:`
-    - input/output of the map
-    - basically write the whole thing :DDDDDDDDDDD
-    - start w/ basic functionality then move on to the other bs (see spec)
+    - **output of the map**
 - [ ] `rover.cpp`
      - sample tracking
      - starting position
