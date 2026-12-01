@@ -1,8 +1,10 @@
 # to do list
-### last updated: 1:24PM, 12/01/2026
+### last updated: 3:33PM, 12/01/2026
 
-- [ ] `world.cpp:`
-    - **output of the map**
+- [X] `world.cpp:`
+    - #### remaining work:
+         - output of the map
+      
 - [ ] `rover.cpp`
      - sample tracking
      - starting position
