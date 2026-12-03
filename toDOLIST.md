@@ -1,5 +1,5 @@
 # to do list
-### last updated: 4:58PM, 12/02/2026
+### last updated: 10:04PM, 12/02/2026
 
 - [X] `world.cpp:`
     - #### remaining work:
@@ -7,20 +7,20 @@
       
 - [X] `rover.cpp`
      - #### remaining work:
-       - deal w/ the reset mechanic
+       - deal w/ the reset mechanic??
        - fix the world thingy 
-       - 
-- [ ] `missions.cpp`
+
+- [X] `missions.cpp`
      - get input/output of missions
      - make sure the fuh ahh rover steps through sequentially after and not during loading
+     - fix the null thingy
      - click compatibility (die)
-- [ ] draw ALL the shit
+- [X] draw ALL the stuff
 - [ ] deal with console output (ggez)
-- [ ] write to summary file
+- [X] write to summary file
 - [ ] make the rover take pics and allat bs if you haven't already
-- [ ] write the extra bs
+- [ ] write the extra stuff
      - missions, world
-- [ ] hope and pray you're done with this fuckass project
-     - if you're not sick of this already do the repeat commands ec but i honestly don't gaf enough if you don't
-     - **clean up the comments so you're not submitting it with a whole bunch of profanity.**
+- [ ] you're done with this project!!
+     -  do the repeat commands ec but only if you've time
      - rebase everything onto master even though github is tweaking
